@@ -1,0 +1,31 @@
+graph TD
+    %% Styling
+    classDef ext fill:#eceff1,stroke:#455a64,stroke-width:1px,stroke-dasharray: 5 5;
+    classDef core fill:#e3f2fd,stroke:#1565c0,stroke-width:2px;
+    classDef db fill:#fff9c4,stroke:#fbc02d,stroke-width:2px;
+    classDef ui fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px;
+
+    %% External Systems
+    Email_Server[("Gmail / Outlook<br/>(IMAP/API)")]:::ext
+    Hotel_Portal[("Hotel Portals<br/>(External URLs)")]:::ext
+
+    %% Core Services
+    subgraph "Backend Infrastructure"
+        Ingestion_Service["<b>Ingestion Service</b><br/>(Python/Celery Worker)<br/>Listens for new emails"]:::core
+        Agent_API["<b>Agent API</b><br/>(FastAPI / LangGraph)<br/>Handles user queries & drafting"]:::core
+        
+        %% The Shared Brain
+        Neo4j[("<b>Neo4j Graph DB</b><br/>(The 'Source of Truth')<br/>Stores: Users, Emails, Chunks, Attachments")]:::db
+    end
+
+    %% Frontend
+    Dashboard["<b>Priority Dashboard</b><br/>(React / Streamlit)"]:::ui
+
+    %% Data Flow
+    Email_Server -->|"1. Push Webhook / Poll"| Ingestion_Service
+    Ingestion_Service -->|"2. Write Structure"| Neo4j
+    
+    Dashboard <-->|"3. HTTP Req/Res"| Agent_API
+    Agent_API <-->|"4. Read Context"| Neo4j
+    Agent_API -->|"5. Send Reply"| Email_Server
+    Agent_API -->|"6. Scrape/Verify"| Hotel_Portal

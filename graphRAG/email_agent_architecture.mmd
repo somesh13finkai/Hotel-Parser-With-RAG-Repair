@@ -1,0 +1,66 @@
+graph TD
+    %% Styling
+    classDef frontend fill:#e3f2fd,stroke:#1565c0,stroke-width:2px;
+    classDef agent fill:#f3e5f5,stroke:#7b1fa2,stroke-width:2px;
+    classDef graphdb fill:#fff9c4,stroke:#fbc02d,stroke-width:2px;
+    classDef ingestion fill:#e0f2f1,stroke:#00695c,stroke-width:2px;
+    classDef ext fill:#eceff1,stroke:#455a64,stroke-width:1px,stroke-dasharray: 5 5;
+
+    %% --- FRONTEND LAYER ---
+    subgraph "Frontend: Priority Command Center"
+        Dashboard["<b>Dashboard UI</b><br/>(React / Streamlit)<br/>- Sorted by Priority (High/Med/Low)<br/>- Status: 'Missing Info' vs 'Ready'"]:::frontend
+        Human["Human Manager"]:::ext
+        Human <-->|"Review & Approve"| Dashboard
+    end
+
+    %% --- AGENTIC LAYER (The Brains) ---
+    subgraph "Intelligent Agent Layer (LangGraph / AutoGen)"
+        Coordinator["<b>Orchestrator</b><br/>(Routes Tasks)"]:::agent
+        
+        %% Agent 1: The Sorter
+        Priority_Agent["<b>Priority Agent</b><br/>Calc: VIP Client + Urgency + $$ Value"]:::agent
+        
+        %% Agent 2: The Auditor (Your Invoice Checker)
+        Compliance_Agent["<b>Compliance/Invoice Agent</b><br/>Checks: Is GSTIN valid? Is Attachment present?"]:::agent
+        
+        %% Agent 3: The Writer
+        Drafting_Agent["<b>Drafting Agent</b><br/>Uses Thread History to write replies"]:::agent
+        
+        %% Agent 4: The Notifier
+        Notification_Agent["<b>Notification Agent</b><br/>Alerts Human if 'Ready'"]:::agent
+    end
+
+    %% --- DATA LAYER (Pure Graph) ---
+    subgraph "Knowledge Layer (Pure GraphRAG)"
+        KG[("<b>Neo4j (The Single Truth)</b><br/>Nodes: Person, Email, Chunk, Attachment<br/>Indices: Vector + Fulltext")]:::graphdb
+    end
+
+    %% --- INGESTION LAYER ---
+    subgraph "Ingestion Pipeline"
+        Email_API[("Gmail/Outlook")]:::ingestion -->|"New Email"| Ingest["Graph Importer"]:::ingestion
+        Ingest -->|"Create Nodes (Email, Chunks)"| KG
+    end
+
+    %% --- FLOWS ---
+    %% 1. Ingestion triggers Agents
+    Ingest -->|"Trigger Event"| Coordinator
+    
+    %% 2. Priority Logic
+    Coordinator -->|"1. Assess Priority"| Priority_Agent
+    Priority_Agent <-->|"Fetch Client Value"| KG
+    Priority_Agent -->|"Update Priority Score"| KG
+    
+    %% 3. Compliance Logic
+    Coordinator -->|"2. Verify Documents"| Compliance_Agent
+    Compliance_Agent <-->|"Check Attachments & GSTIN"| KG
+    
+    %% 4. Decision Fork
+    Compliance_Agent -- "Success (Valid Invoice)" --> Notification_Agent
+    Notification_Agent -->|"Update Dashboard Status"| Dashboard
+    
+    Compliance_Agent -- "Failure (Missing Data)" --> Drafting_Agent
+    Drafting_Agent <-->|"Fetch Thread History (What was asked?)"| KG
+    Drafting_Agent -->|"Draft 'Missing Info' Email"| Dashboard
+
+    %% 5. Dashboard Feed
+    KG -.->|"Live Graph Query (Cypher)"| Dashboard

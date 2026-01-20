@@ -1,0 +1,440 @@
+📄 FILE: RH952306248770_RESELLER_HOTEL_CLOUD_INVOICE_BOOKING.pdf
+   🔧 invoice_hotel_name: 'Hotel Centre Park Bhopal' -> 'The Central Park Hotel'
+   🔧 hotel_gst_number: '23AABCE7582R1Z1' -> '27AABCS7887H2ZR'
+   🔧 hotel_address: 'MG-207, Fortune Ambience 4/2, South Tukoganj, Indore, Indore, Madhya Pradesh, 452001, Indore, Madhya Pradesh, 452001' -> 'Bund Garden Road, Pune 411 001.Telephone: 91 20 4010 4000 Facsimile: 91 20 2605 0211Regd. off: Shalimar Hotel Pvt. Ltd.,August Kranti Marg, Mumbai - 400 036.'
+--------------------------------------------------
+📄 FILE: RH951516257232_RESELLER_HOTEL_CLOUD_INVOICE_BOOKING.pdf
+   🔧 invoice_hotel_name: 'Hotel Mirana, Guwahati' -> 'Novotel Guwahati GS Road'
+   🔧 hotel_gst_number: '18AAGCH8527C1ZK' -> '18AASCS2189M1ZE'
+   🔧 hotel_address: 'Mezzanine Floor, 0, Itag Plaza, ABC, Bylane Number 1, Itag Plaza, Tarun Nagar, Guwahati, Kamrup Metropolitan, Assam, 781005, Guwahati, Assam, 781005' -> 'ANIL PLAZA, 3RD FLOOR ANIL PLAZA 3RD FLOOR, GS ROAD, NEAR IDBI BANK,, Kamrup Metropolitan, 781005.'
+--------------------------------------------------
+📄 FILE: RH942206252840_RESELLER_HOTEL_CLOUD_INVOICE_BOOKING.pdf
+   🔧 invoice_hotel_name: 'Hotel Centre Park Bhopal' -> 'central park hotel'
+   🔧 hotel_gst_number: '23AAGCH8527C1ZT' -> '19AAACC6609P1ZS'
+   🔧 hotel_address: 'MG-207, Fortune Ambience 4/2, South Tukoganj, Indore, Indore, Madhya Pradesh, 452001, Indore, Madhya Pradesh, 452001' -> 'The Central Park Hotel - 20 JBS Haldane Avenue Kolkata WB 700105 India'
+--------------------------------------------------
+📄 FILE: RH931686192378_RESELLER_HOTEL_CLOUD_INVOICE_BOOKING.pdf
+   🔧 invoice_hotel_name: 'Citrus Hotel Cunningham' -> 'CITRUS CUNNINGHAM ROAD BANGALORE'
+   🔧 hotel_gst_number: '29AAGCH8527C1ZH' -> '29AACCB0765G1ZR'
+   🔧 hotel_address: '7th Floor, Tower E, Helios Business Park, Sarjapur Outer Ring Road, Marathahalli, Bengaluru, Bengaluru Urban, Karnataka, 560037, Bengaluru (Bangalore) Urban, Karnataka, 560037' -> '34 Cunningham Road, Bengaluru, India'
+--------------------------------------------------
+📄 FILE: RH921926250660_RESELLER_HOTEL_CLOUD_INVOICE_BOOKING.pdf
+   🔧 invoice_hotel_name: 'Hotel Centre Park Bhopal' -> 'central park hotel'
+   🔧 hotel_gst_number: '23AAGCH8527C1ZT' -> '19AAACC6609P1ZS'
+   🔧 hotel_address: 'MG-207, Fortune Ambience 4/2, South Tukoganj, Indore, Indore, Madhya Pradesh, 452001, Indore, Madhya Pradesh, 452001' -> 'The Central Park Hotel - 20 JBS Haldane Avenue Kolkata WB 700105 India'
+--------------------------------------------------
+📄 FILE: RH920086196278_RESELLER_HOTEL_CLOUD_INVOICE_BOOKING.pdf
+   🔧 invoice_hotel_name: 'Lemon Tree Hotel Whitefield BANGALORE' -> 'Lemon Tree Hotel, Whitefield, Bengaluru;'
+   🔧 hotel_gst_number: 'None' -> '29AAACI2008P1ZF'
+   🔧 hotel_address: 'None' -> '23, EPIP Zone, 560066, Karnataka, India'
+--------------------------------------------------
+📄 FILE: NH98133393212408_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 hotel_gst_number: '27AABCE7582R1ZT' -> '27AADCM5146R1ZV'
+--------------------------------------------------
+📄 FILE: NH98080352387126.pdf
+   🔧 hotel_address: 'PARK HYATT HYDERABAD, ROAD NO 2, BANJARAHILLS, 500034' -> 'PARK HYATT HYDERABAD, BANJARAHILLS, ROAD NO 2, Telangana, 500034'
+--------------------------------------------------
+📄 FILE: NH98071345725324.pdf
+   🔧 invoice_hotel_name: 'Lemon Tree Hotel, Sector 60, Gurugram' -> 'LEMON TREE PREMIER 2, GURUGRAM'
+   🔧 hotel_address: 'Lemon Tree Hotel, Sector 60, Gurgaon (A unit of Fleur Hotels Pvt. Ltd.) Village Ullavas, Urban Complex, Gurugram 122011, Haryana, India' -> 'Lemon Tree Hotel, Sector 60, Gurgaon (A unit of Fleur Hotels Pvt. Ltd.) Place of supply - Haryana (06)\nVillage Ullavas, Urban Complex, Gurugram 122011, Haryana, India'
+--------------------------------------------------
+📄 FILE: NH97099388840208_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'MakeMyTrip (India) Private Limited' -> 'MAKEMYTRIP (INDIA) PRIVATE LIMITED'
+   🔧 hotel_gst_number: 'AADCM5146R' -> '36AADCM5146R1ZW'
+   🔧 hotel_address: 'No. 44 Pillayar Koil Street, Periyar Man, Jawaharlal Nehru Road Anna Nagar Chennai 600040 Tamil Nadu 600006' -> 'La Hometel Hotel - HITECH City Hyderabad'
+--------------------------------------------------
+📄 FILE: NH97083435846172.pdf
+   🔧 invoice_hotel_name: 'HOLIDAY INN EXPRESS HYDERABAD BANJARA HILLS' -> 'BARQUE HOTELS PRIVATE LIMITED'
+   🔧 hotel_address: 'Muncipal No 6-3-563, Banjara Hills, Hyderabad, India-500082' -> 'Holiday Inn Express Hyderabad Banjara Hills\nBARQUE HOTELS PRIVATE LIMITED\nSurvey No 35,\n, Next to Phoenix Avance Business park, Hitec City,, Hyderabad, 500081.'
+--------------------------------------------------
+📄 FILE: NH96064321158006_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'Dev Homestay & Inn' -> 'MAKEMYTRIP (INDIA) PVT. LTD.'
+   🔧 hotel_address: 'Summit Spaze, Cabin-01 12th Floor Wing-B Summit Building Vibhuti Khand Gomti Nagar Lucknow U.P. 226010' -> 'Summit Space Cabin-01 12th Floor Wing-B\nSummit Building Gomti Nagar Lucknow U.P\n226010\nUttar Pradesh 226001'
+--------------------------------------------------
+📄 FILE: NH96003364517330.pdf
+   🔧 hotel_gst_number: '37AAFCC6416Q1Z5' -> '19AAFCC6416Q1Z3'
+   🔧 hotel_address: '31,32,40, Near Jyothi Theatre Ladies gate, Dabagardens, Vishakhapatnam 530020 Andhra Pradesh' -> 'Ja-1, Sector 3, Salt Lake City, Kolkata- 700098, India'
+   🔧 state_code: '37' -> '19'
+--------------------------------------------------
+📄 FILE: NH95137320885234_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'Dev Homestay & Inn' -> 'MAKEMYTRIP (INDIA) PVT. LTD.'
+   🔧 hotel_address: 'Summit Space Cabin-01 12th Floor Wing-B, Summit Building Gomti Nagar, Lucknow U.P 226010' -> 'Summit Space Cabin-01 12th Floor Wing-B\nSummit Building Gomti Nagar Lucknow U.P\n226010\nUttar Pradesh 226001'
+--------------------------------------------------
+📄 FILE: NH95090389681862_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'MakeMyTrip (India) Private Limited' -> 'Makemytrip (India) Private Limited'
+   🔧 hotel_gst_number: '12AADCM5146R1Z6' -> '36AADCM5146R1ZW'
+   🔧 hotel_address: 'Hotel Aane, KB Commercial complex, Bank Tinali, Papum Pare, Arunachal Pradesh, 791111' -> 'La Hometel Hotel - Hitech City Hyderabad'
+--------------------------------------------------
+📄 FILE: NH94064395659032_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'Hotel Raman'S' -> 'MAKE MY TRIP (INDIA) PVT. LTD.'
+   🔧 hotel_address: '19th Floor, Epitome Building No. 5, DLF Cyber City, DLF Phase III, Gurugram-122002, Haryana' -> '15/16, N.G.Acharya Marg, Opposite Chembur Railway Station, Chembur East, 400071 Mumbai, IN'
+--------------------------------------------------
+📄 FILE: NH93024347652262.pdf
+   🔧 invoice_hotel_name: 'Ashraya International Hotel' -> 'ASHRAYA INTERNATIONAL HOTEL'
+   🔧 state_code: 'KARNATAKA' -> 'Karnataka'
+   🔧 total_amount: '2841.0' -> '2840.88'
+--------------------------------------------------
+📄 FILE: NH92168343352076_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'MakeMyTrip (India) Private Limited' -> 'Makemytrip (India) Private Limited'
+   🔧 hotel_gst_number: '29AADCM5146R1ZR' -> '36AADCM5146R1ZW'
+   🔧 hotel_address: 'DivyaShree Technopolis The Landmark Group Building NEAR CGI 77 Town Centre 2nd Floor, Block B, Building No 3 Off Old Airport Road Behind Hindustan Aeronautics Limited Bangalore 560037 Karnataka 560001' -> 'La Hometel Hotel - Hitech City Hyderabad'
+--------------------------------------------------
+📄 FILE: NH92072353021100.pdf
+   🔧 hotel_address: 'E-6A, Mandore Industrial Area Nagaur Road, 9 Mile, Jodhpur (Raj.) - 342007' -> 'E-6A, Mandore Industrial Area, Nagaur Road, 9 Mile, Jodhpur (Raj.) - 342007'
+--------------------------------------------------
+📄 FILE: NH92030396323904_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'Hotel Elite By Signature Group' -> 'MAKEMYTRIP (INDIA) PRIVATE LIMITED'
+   🔧 hotel_address: '310,3rd Floor, Bhuvana Towers, CMR Exclusive Building, Opp. Taj Tristar, 91 SD Road, Hyderabad, Telangana, 500003 Telangana 500034' -> 'La Hometel Hotel - HITECH City Hyderabad'
+--------------------------------------------------
+📄 FILE: NH91126350889152.pdf
+   🔧 invoice_hotel_name: 'THE BLOOMS COCHIN PREMIUM HOTEL' -> 'The Blooms Cochin'
+   🔧 hotel_address: 'Infopark Road, Kusumagiri PO, Kakkanad, Kochi - 682 030' -> 'Infopark Road, Kusumagiri P O,\nKakkanad, Kochi - 682 030,'
+   🔧 total_amount: '9932.0' -> '9931.79'
+--------------------------------------------------
+📄 FILE: NH90206403868020_UNREGISTERED_HOTEL_SALE_INCOME.pdf
+   🔧 invoice_hotel_name: 'MakeMyTrip (India) Private Limited' -> 'Makemytrip (India) Private Limited'
+   🔧 hotel_gst_number: '33AADCM5146R1Z2' -> '05AADCM5146R1Z1'
+   🔧 hotel_address: 'The Hive(Xpandr Ventures India Pvt Ltd) No. 44 Pillayar Koil Street, VR Chennai Mall, Jawahar lal Nehru road Anna Nagar Chennai 600040 Tamil Nadu 600006' -> 'Shop No. 21 Tula Palace Araghar Haridwar Road, Dehradun Uttrakhand-248001'
+   🔧 state_code: '33' -> '05'
+--------------------------------------------------
+📄 FILE: NH90165337367156.pdf
+   🔧 invoice_hotel_name: 'Hotel Parc Estique' -> 'HOTEL PARC ESTIQUE'
+   🔧 hotel_address: 'Central Park Smart Hotels Pvt.Ltd Next to Phoenix Mall, Viman Nagar, Nagar Road, Pune 411014 India' -> 'Central Park Smart Hotels Pvt.Ltd\nNext to Phoenix Mall, Viman Nagar,\nNagar Road, Pune 411014 India'
+--------------------------------------------------
+📄 FILE: NH90141316688446.pdf
+   🔧 invoice_hotel_name: 'A Unit of Kaizen Hotels and Resorts Limited.' -> 'Peerless Sarovar Portico - Durgapur - A Sarovar Hotel'
+   🔧 hotel_address: 'Sahid Khudiram Sarani, City Center, Durgapur- 713 216, India' -> 'Sahid Khudiram Sarani, City Center, \nDurgapur- 713 216, India'
+--------------------------------------------------
+📄 FILE: Mr. Teja, Mallemala Sai ( 2408-I-HM0919 ).pdf
+   🔧 invoice_hotel_name: 'Holiday Inn Express PUNE HINJEWADI' -> 'Black Panther Hotel'
+   🔧 hotel_address: 'Survey No. 9/2, Phase-1, Hinjewadi, Pune, India-411057' -> 'Survey No. 9/2,\nPhase-1, Hinjewadi,\nPune, India-411057'
+--------------------------------------------------
+📄 FILE: Mr Paul, Akhil ( 2409-I-HM1479 ).pdf
+   🔧 invoice_hotel_name: 'Holiday Inn Express PUNE HINJEWADI' -> 'Black Panther Hotel'
+   🔧 hotel_address: 'Survey No. 9/2, Phase-1, Hinjewadi, Pune, India-411057' -> 'Survey No. 9/2,\nPhase-1, Hinjewadi,\nPune, India-411057'
+--------------------------------------------------
+📄 FILE: Mr Khinchi, Mayank ( 2503-I-HM1501 ).pdf
+   🔧 invoice_hotel_name: 'Holiday Inn Express PUNE HINJEWADI' -> 'Black Panther Hotel'
+   🔧 hotel_address: 'Survey No. 9/2, Phase-1, Hinjewadi, Pune, India-411057' -> 'Survey No. 9/2,\nPhase-1, Hinjewadi,\nPune, India-411057'
+--------------------------------------------------
+📄 FILE: Bill(6894).PDF
+   🔧 invoice_hotel_name: 'FORTUNE PARK BBD LUCKNOW' -> 'VIRAJ INTERNATIONAL'
+   🔧 hotel_address: '29/7, Rana Pratap Marg, Lucknow. 226001 - INDIA' -> '988801850529/7, Rana Pratap Marg , Lucknow. 226001 - INDIA'
+--------------------------------------------------
+📄 FILE: 223.pdf
+   🔧 invoice_hotel_name: 'A Unit of Hotel Hans Pvt Ltd' -> 'Anya Hotel And Resorts;'
+   🔧 hotel_address: 'BUILDING BLOCK A PLOT 42, GOLF COURSE ROAD DLF PHASE 5, SECTOR 43 GURUGRAM, HR GURGAON 122002' -> 'Anya Hotel And Resorts 42, Golf Course Rd DLF Phase 5, Sector 43 Gurugram, Haryana Gurgaon 122002\nPhone:1246791234\nemail:centralreservations@anyahotels.com Web:www.anyahotels.com'
+   🔧 total_amount: '679.0' -> '678.5'
+--------------------------------------------------
+📄 FILE: 21774.pdf
+   🔧 hotel_address: 'Survey No. 64, 15, 24, 25 & 26, Hitech City Rd, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana 500081.' -> 'Survey No. 64, 15, 24, 25 & 26, Hitech City Rd, HUDA Techno Enclave, HITEC City, Hyderabad, Telangana 500081. Ph#: 040 6736 3636 Fax: 040 6736 3637'
+--------------------------------------------------
+📄 FILE: 01a0a59eb35f1a95285d7c529b42dc31_01a0a59eb35f1a95285d7c529b42dc31_MR. Akhil Bhambri.PDF
+   🔧 invoice_hotel_name: 'Novotel Chennai Chamiers Road (A Unit of AG Hospitalities Pvt. Ltd.)' -> 'A G HOSPITALITIES PRIVATE LIMITED'
+   🔧 hotel_address: 'No 11 Chamiers Road, Nandanam, Chennai, Tamil Nadu, India, PIN - 600035' -> 'No 11 Chamiers Road, Nandanam, Chennai, Tamil Nadu, India, PIN – 600035, State Code - 33'
+--------------------------------------------------
+📄 FILE: 019d70845fb7d4fb372cd97a49065e7f_019d70845fb7d4fb372cd97a49065e7f_426416.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0198f270705379a20261b9619bf30d41_0198f270705379a20261b9619bf30d41_227146.PDF
+   🔧 invoice_hotel_name: 'Ibis New Delhi Aerocity' -> 'ibis New Delhi Aerocity - An AccorHotels Brand'
+--------------------------------------------------
+📄 FILE: 0190c6645fd4cf725e7fcda386c85585_192413.pdf
+   🔧 invoice_hotel_name: 'JAIPRAKASH ASSOCIATED LIMITED' -> 'JAYPEE RESIDENCY MANOR'
+   🔧 hotel_address: 'Mussoorie, Uttarakhand' -> 'JAIPRAKASH ASSOCIATED LIMITED.CATEGORY ACCOMODATION, RESTURANT, MANDAP KEEPAR & CONVENTION SERVICE'
+--------------------------------------------------
+📄 FILE: 019022d92860348bd2cb0bcb7233e7e1_019022d92860348bd2cb0bcb7233e7e1_Mr. Bikram Dasgupta.pdf
+   🔧 invoice_hotel_name: 'The Leela Ambience Gurugram Hotel & Residences (A Unit of Ambience Hotels & Resorts Pvt. Ltd.)' -> 'AMBIENCE HOTELS and RESORTS PRIVATE LIMITED'
+   🔧 hotel_address: 'Ambience Island, NH-8, Gurugram, Haryana-122002' -> 'Ambience Island, NH-48,, Gurgaon, Gurugram, Haryana, 122002 India'
+--------------------------------------------------
+📄 FILE: 017476a7495252a07063a260ea4d4042_017476a7495252a07063a260ea4d4042_1642.pdf
+   🔧 invoice_hotel_name: 'Singhania Sarovar Portico' -> 'Singhania Sarovar Portco (A Unit of Singhania Buildcon Pvt. Ltd.);'
+   🔧 hotel_address: 'Near AIIMS Hospital | G. E. Road | P.O. Tatibandh Raipur (C.G.) | Pin - 492 099' -> 'Near AIIMS Hospital | G. E. Road | P.O. Tabandh Raipur (C.G.) | Pin - 492 099 Mobile - +91 9285008400 | Board No.- +91 771 478 8888'
+--------------------------------------------------
+📄 FILE: 016e5a2a3852a278506b2a4d51dede11_016e5a2a3852a278506b2a4d51dede11_272602.pdf
+   🔧 invoice_hotel_name: 'Holiday Inn New Delhi Mayur Vihar Noida' -> 'EROS GRAND RESORTS AND HOTELS PRIVATE LIMITED'
+   🔧 hotel_address: 'PLOT NO 13-A, MAYUR VIHAR DISTRICT CENTRE, AYUR VIHAR, 110091.' -> '13 A, MAYUR VIHAR, DISTRICT CENTRE,NEW DELHI - 110091, TEL: +91 11 41105555'
+--------------------------------------------------
+📄 FILE: 016895ed1b738ce465677c54a63e5115_016895ed1b738ce465677c54a63e5115_429327.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 016161a42fed6c818ee314e60613931b_016161a42fed6c818ee314e60613931b_38102.pdf
+   🔧 invoice_hotel_name: 'Hyatt Place Bharuch' -> 'HYATT PLACE Bharuch;Hyatt Place Bharuch'
+   🔧 hotel_address: 'Collage Road, opp. SVMIT Collage, Old NH8, Bharuch, Gujarat, 392002' -> 'SURVEY No. 83/7, PLOT NO. 4 TO 10, SONAL PARTY PLOT, NH 64, Bharuch,\nBharuch, Gujarat, Gujarat, 392002'
+--------------------------------------------------
+📄 FILE: 015f473e3ee793a44077d88fe49abad7_015f473e3ee793a44077d88fe49abad7_Nidhi Patni.pdf
+   🔧 invoice_hotel_name: 'Holiday Inn Mumbai International Airport' -> 'SHELL INN (INTERNATIONAL) PRIVATE LIMITED'
+   🔧 hotel_address: 'Sakinaka Junction, Andheri Kurla Road Andheri East, Mumbai 400 072, India' -> 'Mumbai Intenational Airport, Shell Inn International Pvt Ltd. Unit Holiday Inn,\nAndheri East, Andheri Kurla Road, Sakinalka Junction, Maharashtra, 400072'
+--------------------------------------------------
+📄 FILE: 0156e6f19a2046259a5f58234d12d58d_0156e6f19a2046259a5f58234d12d58d_455778.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 01531541d2928897d4ab98143c813eaf_01531541d2928897d4ab98143c813eaf_BT25112721183816.pdf
+   🔧 hotel_gst_number: 'None' -> '05AAEHD4211L1ZN'
+   🔧 hotel_address: 'None' -> '17 Rajpur Road, Dehradun, Uttarakhand, 248001, India'
+--------------------------------------------------
+📄 FILE: 01528cad627379d9d20d83af877d7a14_01528cad627379d9d20d83af877d7a14_Bill(3410).PDF
+   🔧 invoice_hotel_name: 'Regenta Central Hestia, Dahej' -> 'Regenta Central Hestia, Dahej;'
+   🔧 hotel_address: 'Survey no.106, Bhensali, Taluka Vagra, District Bharuch, Gujarat-392130' -> 'Survey no.106, Bhensali, Taluka Vagra , \nDistrict Bharuch, Gujarat-392130'
+--------------------------------------------------
+📄 FILE: 014d23eabf45952deb8a6258b57a5ffb_INV NO. 95626.pdf
+   🔧 invoice_hotel_name: 'FOUR POINTS BY SHERATON KARTIK TOWERS LLP' -> 'FOUR POINTS;Four Points'
+   🔧 hotel_address: 'Plot No 9, Khasra No 32/7, New Delhi, 110037' -> 'COMMERCIAL CENTRE,\n48/1, MALCHA MARG, DELHI,, Central Delhi, 110021.'
+--------------------------------------------------
+📄 FILE: 0146462622b6bf3f15c1738606ca00e5_0146462622b6bf3f15c1738606ca00e5_467698.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0141824a854ca8c39942e0567128b93a_0141824a854ca8c39942e0567128b93a_394686.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0135fe91c9789c468f75a1411c348515_0135fe91c9789c468f75a1411c348515_427849.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 013445cf4f8576dabafb7bfcf33fd012_013445cf4f8576dabafb7bfcf33fd012_435807.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 012213e40441e6041541b430931d51cd_012213e40441e6041541b430931d51cd_Ernst & Young LLP.pdf
+   🔧 invoice_hotel_name: 'Lords Inn Jodhpur' -> 'A Unit of Kuchaman Hotels & Resorts'
+   🔧 hotel_address: 'Plot No.1C, Pokharan Banglow PWD Circle High Court Colony Road, Jodhpur - 342001, Rajasthan' -> 'Plot No. 1C High Court Colony Road, Near PWD Circle, Jodhpur-342001(RAJ)'
+--------------------------------------------------
+📄 FILE: 011ce3c7f9e376ddd52786f6bcff1ee5_011ce3c7f9e376ddd52786f6bcff1ee5_7122500264.pdf
+   🔧 invoice_hotel_name: 'Taj Lands End Mumbai' -> 'THE INDIAN HOTELS COMPANY LTD'
+   🔧 hotel_address: 'Bandstand, Bandra West Mumbai- 400050 - 400050, India' -> 'The Indian Hotels Company Limited Bandstand, Bandra West Mumbai- 400050 - 400050, India'
+--------------------------------------------------
+📄 FILE: 010f45e9c24fc1e94edb013dcd674004_010f45e9c24fc1e94edb013dcd674004_Mr. Ayush Kumar.pdf
+   🔧 invoice_hotel_name: 'Park Inn by Radisson' -> 'MANDOT HOSPITALITY LLP'
+   🔧 hotel_address: 'Park Inn by Radisson, Surat, Mandot Hospitality L.L.P Near Sanjeev Kumar Auditorium,SBC Corner, Pal Adajan, Surat Gujarat 395009' -> 'Plot No, 36/1, floor- GF, SAINT GOBAIN INDIA PRIVATE LIMITED, GIDC, Jhgadia Industrial Estate Bharuch GJ 393110 India'
+--------------------------------------------------
+📄 FILE: 010e813650dcca1452d10d780218f655_010e813650dcca1452d10d780218f655_DESIYA_181025_436564661.PDF
+   🔧 invoice_hotel_name: 'THE PARK CHENNAI' -> 'The Park Chennai'
+   🔧 hotel_gst_number: 'None' -> '33AAACT1973R1Z5'
+   🔧 hotel_address: 'None' -> '355, Anna Salai, Chennai 600002, India'
+--------------------------------------------------
+📄 FILE: 0102bc60818ec9cfd621c6e9e98549bd_0102bc60818ec9cfd621c6e9e98549bd_450482.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00ffd1be647567c4adc3de6ad84950b3_00ffd1be647567c4adc3de6ad84950b3_416964.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00fe824ea9857b93b3e66e70ae189b44_00fe824ea9857b93b3e66e70ae189b44_426619.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00fac953e652aa18558ed07fee889684_00fac953e652aa18558ed07fee889684_BT25111920170974.pdf
+   🔧 invoice_hotel_name: 'LEMON TREE HOTEL KALINA BKC MUMBAI' -> 'Lemon Tree Hotel - Kalina'
+   🔧 hotel_gst_number: 'None' -> '27AAACN2568H2ZD'
+   🔧 hotel_address: 'None' -> '176, Cst Road, Santacruz East, Kalina, Mumbai - 400098, Maharashtra, India'
+--------------------------------------------------
+📄 FILE: 00f7be932a60799abea73aa02ed80b00_BILL NO. 1793.pdf
+   🔧 invoice_hotel_name: 'AVON RUBY' -> 'H0TEL AVON RUBY'
+   🔧 hotel_address: '14TH FLOOR, THE RUBY 29, SENAPATI BAPAT MARG, DADAR(WEST) Mumbai - 400028, Maharashtra India' -> 'Marathon Innova Building, 202, 2nd floor wing, marathon Next Gen Complex, Opp peninsula Corporate Park\nMumbai, Maharashtra India'
+--------------------------------------------------
+📄 FILE: 00f3c9ef18a8f7496e30cb05f9d5f196_00f3c9ef18a8f7496e30cb05f9d5f196_Bill(4854).PDF
+   🔧 invoice_hotel_name: 'Raj Mahal Hotel' -> 'Cleartrip Packages & Tours Private Limited'
+   🔧 hotel_address: 'UTTARPARA, KOTRUNG HOOGHLY/WEST BENGAL/' -> 'SPD MEDINIPUR /W EST BENGAL /721232'
+--------------------------------------------------
+📄 FILE: 00ea83b4995a4f576e97bd506330a238_INVOICE 05-08-2025(1).pdf
+   🔧 invoice_hotel_name: 'ROYAL ORCHID RESORT & CONVENTION CENTRE' -> 'MARUTHI?COMFORTS?INN?PRIVATE?LIMITED'
+   🔧 hotel_address: 'Royal Orchid Resorts & Convention Centre, Allalasandra, Bellary Road, Near Jakkur Flying Club, Bangalore 560065.' -> 'Royal Orchid Resorts & Convention Centre,\nAllalasandra, Bellary Road, Near Jakkur Flying Club,\nBangalore 560065.'
+--------------------------------------------------
+📄 FILE: 00e806d345fce25dd130a1369407a503_00e806d345fce25dd130a1369407a503_390502.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'Unit 001, Ground Floor, DTC Building, Sitaram Mills Compound, N.M.Joshi Marg (Delisle Road), Lower Parel (E)' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00e15a2fb80a4b5796cdaf734fd92359_00e15a2fb80a4b5796cdaf734fd92359_468020.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'Unit 001, Ground Floor, DTC Building, Sitaram Mills Compound N.M.Joshi Marg (Delisle Road), Lower Parel (E),' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00dffeb37c18cc04de7482891860bf5c_00dffeb37c18cc04de7482891860bf5c_415081.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'Unit 001, Ground Floor, DTC Building, Sitaram Mills Compound N.M.Joshi Marg (Delisle Road), Lower Parel (E),' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00dcdcd78ff197b170662c6aa8da2e4c_00dcdcd78ff197b170662c6aa8da2e4c_469200.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00d9bddec4a1679d3fd535eb4573e46e_Yatra for Business Private Limited 247452 Mr. Vinayak Doval Ack No.  112525882731540.pdf
+   🔧 invoice_hotel_name: 'THE CHANCERY PAVILION' -> 'ELIXIR ENTERPRISES AND HOTELS PRIVATE LIMITED'
+   🔧 hotel_address: 'No. 92, Z Square, Koramangala 5th Block, Bangalore, Bengaluru Urban, Karnataka, 560034' -> 'TOWER A, Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru Urban, Karnataka, 560103 #135, Residency Road, Bangalore - 560025, India'
+--------------------------------------------------
+📄 FILE: 00d6f0febda80d8352bb2bd2c940cdb6_00d6f0febda80d8352bb2bd2c940cdb6_612452530.pdf
+   🔧 invoice_hotel_name: 'Lemon Tree Premier - Mumbai International Airport' -> 'LEMON TREE HOTEL- MUMBAI ( A UNIT OF Fleur Hotels Private limited)'
+   🔧 hotel_address: 'Opp. Mittal Estate, Andheri Kurla Road Andheri East, Mumbai 400059, Maharashtra, India' -> 'Lemon Tree Premier - Mumbai International Airport (A Unit of Fleur Hotels Pvt. Ltd.) Opp. Mittal Estate, Andheri Kurla Road Andheri East, Mumbai 400059, Maharashtra, India'
+--------------------------------------------------
+📄 FILE: 00d3aac2fd8ac2e9c10c1f820fb4c622_00d3aac2fd8ac2e9c10c1f820fb4c622_498829.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00cfe3f1fbbfc25b007b6802bf286c21_RIGK-24255626.pdf
+   🔧 invoice_hotel_name: 'Regenta Inn Grand Koramangala by Royal Orchid Hotels-Bangalore' -> 'GRAND CONTINENT HOTELS LIMITED; Grand Continent; Regenta INN Grand Koramangala; Regenta INN Grand Koramangala by Royal Orchid Hotels; Regenta Inn 4th Block Koramangala; Regenta Inn Indiranagar; Regenta inn indiranagar; Tulip Inn Koramangala'
+   🔧 hotel_address: 'No.3, 3rd Main road, 80ft Road, Koramangala 8th Block, Opposite Indoor Stadium, Bangalore - 560095. Karnataka, India' -> 'Sy. 74, ITPL Main Rd, near BEML Layout, off \nKundalahalli Main Road, BEML Layout , \nBrookefield, Bengaluru, Karnataka \nPincode:-560066'
+--------------------------------------------------
+📄 FILE: 00c9e72eb09954bf8cda02ecfcba0369_00c9e72eb09954bf8cda02ecfcba0369_461411.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00bde4c9d0f8b0e0aba232e34dc735b1_00bde4c9d0f8b0e0aba232e34dc735b1_Naresh Kumar.pdf
+   🔧 invoice_hotel_name: 'GRAND CONTINENT BROOKEFIELD-BENGALURU' -> 'GRAND CONTINENT HOTELS LIMITED; Grand Continent; Regenta INN Grand Koramangala; Regenta INN Grand Koramangala by Royal Orchid Hotels; Regenta Inn 4th Block Koramangala; Regenta Inn Indiranagar; Regenta inn indiranagar; Tulip Inn Koramangala'
+   🔧 hotel_address: 'Sy. 74, ITPL Main Rd, near BEML Layout, off Kundalahalli Main Road, BEML Layout, Brookefield, Bengaluru, Karnataka Pincode:-560066' -> 'Sy. 74, ITPL Main Rd, near BEML Layout, off \nKundalahalli Main Road, BEML Layout , \nBrookefield, Bengaluru, Karnataka \nPincode:-560066'
+--------------------------------------------------
+📄 FILE: 00b6f70229105bdd88a92c52db2b3974_00b6f70229105bdd88a92c52db2b3974_CT_2510146936.pdf
+   🔧 hotel_address: 'OPPOSITE GTB ACADEMY SCHOOL SAILANA BANSWARA ROAD BALAJI RATLAM PIN CODE 457001 MADHYA PRADESH (INDIA)' -> 'OPPOSITE GTB ACADEMY SCHOOL SAILANA BANSWARA ROAD\nBALAJI RATLAM PIN CODE 457001 MADHYA PRADESH (INDIA)\nCENTRAL\nHOTEL - BANQUETS - CLUB'
+   🔧 tax_amount: '218.26' -> '218.24'
+   🔧 subtotal_amount: '4364.99' -> '4364.76'
+   🔧 room_rent_amount: '4364.99' -> '4364.76'
+   🔧 hsn_996311_amount: '4364.99' -> '4364.76'
+   🔧 cgst_amount: '109.13' -> '109.12'
+   🔧 sgst_amount: '109.13' -> '109.12'
+--------------------------------------------------
+📄 FILE: 00b41afdf671247ea9613972664de37f_00b41afdf671247ea9613972664de37f_422257.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00af4d4e723da45cd4fbe7491d86b2b1_00af4d4e723da45cd4fbe7491d86b2b1_414726.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00a7e388f9e264d16b3c111d8c27acc0_00a7e388f9e264d16b3c111d8c27acc0_ARMT25-2393.pdf
+   🔧 invoice_hotel_name: 'NARANGS INTERNATIONAL HOTELS PVT LTD' -> 'THE AMBASSADOR MARINE DRIVE'
+   🔧 hotel_address: 'R-4, CIDCO, Jalna Road Opposite High court Chhatrapati Sambhajinagar 431003' -> 'R-4, CIDCO, Jalna Road Opposite High court  Chhatrapati Sambhajinagar 431003'
+   🔧 total_amount: '17207.0' -> '17206.56'
+--------------------------------------------------
+📄 FILE: 00a545e63d008bb9db7d454e0bc13c14_00a545e63d008bb9db7d454e0bc13c14_470115.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 009f89c5b12bc9034c89ebbf204c1ac9_009f89c5b12bc9034c89ebbf204c1ac9_494896.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 009d3c411c29fdecb884febebbb9e374_009d3c411c29fdecb884febebbb9e374_Bill(7805).PDF
+   🔧 invoice_hotel_name: 'Raj Mahal' -> 'Cleartrip Packages & Tours Private Limited'
+   🔧 hotel_address: 'MEDINIPUR/WEST BENGAL/721232' -> 'SPD MEDINIPUR /W EST BENGAL /721232'
+--------------------------------------------------
+📄 FILE: 009b4b0dce95f4e70eb5b6158c349f6b_009b4b0dce95f4e70eb5b6158c349f6b_407989.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0096d2496e62523166c32c2eb5877711_0096d2496e62523166c32c2eb5877711_FM1838BIL0024101.PDF
+   🔧 invoice_hotel_name: 'WELCOMHOTEL AHMEDABAD' -> 'Welcomhotel by ITC Hotels, Ashram Road, Ahmedabad'
+   🔧 hotel_address: '15, ASHRAM ROAD, DANDI KUCH CIRCLE, AHMEDABAD - 380013, GUJARAT, INDIAN' -> '15, ASHRAM ROAD, DANDI KUCH CIRCLE, AHMEDABAD - 380013, GUJARAT, INDIA'
+--------------------------------------------------
+📄 FILE: 0088e5454852c1c849818db52220aea3_Cleartrip Packages & Tours 209929 Mrs. Renu Nandwani Ack No.  212410009813832.pdf
+   🔧 invoice_hotel_name: 'THE CHANCERY PAVILION' -> 'ELIXIR ENTERPRISES AND HOTELS PRIVATE LIMITED'
+   🔧 hotel_address: '#135, Residency Road, Bangalore - 560025, India' -> 'TOWER A, Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru Urban, Karnataka, 560103 #135, Residency Road, Bangalore - 560025, India'
+--------------------------------------------------
+📄 FILE: 00854e97f7e3941db55b706ac3fe107e_00854e97f7e3941db55b706ac3fe107e_466292.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00832233a0ca14cd71518b9c940c7b74_00832233a0ca14cd71518b9c940c7b74_2262.pdf
+   🔧 invoice_hotel_name: 'COMFORT HOTEL' -> 'COMFORT HOTEL;'
+--------------------------------------------------
+📄 FILE: 007cf0ffdf7e2cbc6573a94f2e06e041_007cf0ffdf7e2cbc6573a94f2e06e041_Bill(4661).PDF
+   🔧 hotel_address: '8-8-36 Gajuwaka Main Road, Visakhapatnam - 530026 A.P, India.' -> '8-8-36 Gajuwaka Main Road,\nVisakhapatnam - 530026 A.P, India.'
+--------------------------------------------------
+📄 FILE: 007bf826847b4fecc301534f8e7e6797_007bf826847b4fecc301534f8e7e6797_423628.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0077743942fd2c93fe0de5aa668cb4b6_0077743942fd2c93fe0de5aa668cb4b6_aa703175.pdf
+   🔧 hotel_address: 'PALDI, AHMEDABAD, GUJARAT' -> 'Plot 9, 123, 124, 125, GIDC, Ankleshwar Indust Estate, Bharuch, Gujarat, 393002 BHARUCH, GUJARAT'
+--------------------------------------------------
+📄 FILE: 0076baf77f1a43c2b47aa7b7ff7a2a40_0076baf77f1a43c2b47aa7b7ff7a2a40_h7484_folio_india_buckets_190623 (1).PDF
+   🔧 invoice_hotel_name: 'ibis New Delhi Aerocity' -> 'ibis New Delhi Aerocity - An AccorHotels Brand'
+--------------------------------------------------
+📄 FILE: 00704ab13fc9dbef60af61b72e8e3012_Atul Patel 13440.pdf
+   🔧 invoice_hotel_name: 'THE PARK Indore' -> 'CLEARTRIP PACKAGES & TOURS PRIVATE LIMITED'
+--------------------------------------------------
+📄 FILE: 006c6d59a1d3c1654230278c22fc3378_006c6d59a1d3c1654230278c22fc3378_478493.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 006b4ec8a897efcc22063c93a391b46a_Cleartrip Packages & Tours 212648 Ms. RIASHREE MUKHERJEE Ack No.  212410013292151.pdf
+   🔧 invoice_hotel_name: 'THE CHANCERY PAVILION' -> 'ELIXIR ENTERPRISES AND HOTELS PRIVATE LIMITED'
+   🔧 hotel_address: '#135, Residency Road, Bangalore - 560025, India' -> 'TOWER A, Embassy Tech Village, Outer Ring Road, Devarabeesanahalli Village, Bengaluru Urban, Karnataka, 560103 #135, Residency Road, Bangalore - 560025, India'
+--------------------------------------------------
+📄 FILE: 005c62e87414621f958266fc7408050e_005c62e87414621f958266fc7408050e_460740.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 005797984914ab1924aa2f986b2c0d37_005797984914ab1924aa2f986b2c0d37_Mr. RamachandraRao Kondala.pdf
+   🔧 invoice_hotel_name: 'Lemon Tree Premier - Mumbai International Airport' -> 'LEMON TREE HOTEL- MUMBAI ( A UNIT OF Fleur Hotels Private limited)'
+   🔧 hotel_address: 'Opp. Mittal Estate, Andheri Kurla Road Andheri East, Mumbai 400059, Maharashtra, India' -> 'Lemon Tree Premier - Mumbai International Airport (A Unit of Fleur Hotels Pvt. Ltd.) Opp. Mittal Estate, Andheri Kurla Road Andheri East, Mumbai 400059, Maharashtra, India'
+--------------------------------------------------
+📄 FILE: 00500fe8323f5a2f96dbbcc909f42b90_00500fe8323f5a2f96dbbcc909f42b90_BT25111819984914.pdf
+   🔧 hotel_gst_number: 'None' -> '36AAQFV2204F1Z8'
+   🔧 hotel_address: 'HYDERABAD' -> 'Lumbini Avenue Behind Preston Prime Mall & Multiplex Gachibowli Hyderabad Telangana 500081'
+--------------------------------------------------
+📄 FILE: 003f5b6f967ca204ce92cd42248ab091_003f5b6f967ca204ce92cd42248ab091_IXE2369000024924.pdf
+   🔧 invoice_hotel_name: 'GINGER' -> 'Ernst & Young LLP'
+   🔧 hotel_address: 'UB City, Canberra Block 12&13 Floor No.24, Vittal Mallya Road Bengaluru Karnataka India 560001' -> '6TH,12TH &13TH FLOOR,UB CITY CANBEERA\nBLOCK NO 24 VITTAL MALLYA ROAD\nBANGALORE\nKARANATAKA\nINDIA 139031'
+--------------------------------------------------
+📄 FILE: 003bee36312a54b253f1e070ce617ba6_003bee36312a54b253f1e070ce617ba6_468107.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'Unit 001, Ground Floor, DTC Building, Sitaram Mills Compound N.M.Joshi Marg (Delisle Road), Lower Parel (E),' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0038ba7b43fcc04270f20125c33157b9_0038ba7b43fcc04270f20125c33157b9_454522.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0032832a7785f46ef952438dea32bfa0_0032832a7785f46ef952438dea32bfa0_412732.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 0030aa46a414b16541e6896af1c68617_0030aa46a414b16541e6896af1c68617_MHKCP40461.pdf
+   🔧 invoice_hotel_name: 'MERCURE HYDERABAD KCP' -> 'MERCURE HYDERABAD KCP - AN ACCORHOTELS BRAND'
+   🔧 hotel_address: 'MERCURE HYDERABAD KCP,6-3-551, SOMAJIGUDA, 500082' -> 'MERCURE HYDERABAD KCP, 6-3-551, SOMAJIGUDA, KCP CIRCLE, ERRAMANZIL, Telangana, 500082'
+--------------------------------------------------
+📄 FILE: 002dfc1622450b0f36062262bbe6d189_002dfc1622450b0f36062262bbe6d189_419175.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 002cdca995ae29d9c9769ac4cb1c8451_002cdca995ae29d9c9769ac4cb1c8451_Bill(4225).PDF
+   🔧 invoice_hotel_name: 'Regenta Central Hestia, Dahej (A unit of Hestia Hospitality Pvt Ltd.)' -> 'Regenta Central Hestia, Dahej;'
+   🔧 hotel_address: 'Survey no.106, Bhensali, Taluka Vagra, District Bharuch, Gujarat-392130' -> 'Survey no.106, Bhensali, Taluka Vagra , \nDistrict Bharuch, Gujarat-392130'
+--------------------------------------------------
+📄 FILE: 00283cad03d0a46db6f0e229df2c58cf_00283cad03d0a46db6f0e229df2c58cf_398589.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 00281f795082ad0d70d85c631f5da872_00281f795082ad0d70d85c631f5da872_264367.PDF
+   🔧 invoice_hotel_name: 'Ibis New Delhi Aerocity' -> 'ibis New Delhi Aerocity - An AccorHotels Brand'
+--------------------------------------------------
+📄 FILE: 00246ab1ab4b083f6d2752343022c0f2_00246ab1ab4b083f6d2752343022c0f2_395903.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: '' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 002366164deec0af9d44c7a8f86903bd_002366164deec0af9d44c7a8f86903bd_453831.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'None' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 001b5572cb91af35c4692746ff0eb229_001b5572cb91af35c4692746ff0eb229_Raj Hendry.pdf
+   🔧 invoice_hotel_name: 'Lemon Tree Hotel, Delhi Airport' -> 'RED FOX HOTEL, DELHI AIRPORT'
+   🔧 hotel_address: 'Asset No. 6, Aerocity Hospitality District, New Delhi 110037.India' -> 'ASSET NO-06, AEROCITY\nHOSPITALITY DISTRICT, NEAR IGI\nAIRPORT, DELHI-110037,\nDELHI-110037, 7-Delhi.'
+--------------------------------------------------
+📄 FILE: 001357a174f5eec7c8da9567877909ff_001357a174f5eec7c8da9567877909ff_461388.pdf
+   🔧 invoice_hotel_name: 'SAHARA STAR' -> 'SAHARA STAR HOTEL'
+   🔧 hotel_address: 'Unit 001, Ground Floor, DTC Building, Sitaram Mills Compound N.M.Joshi Marg (Delisle Road), Lower Parel (E),' -> 'City LedgerCompany Travel Agent Clear Trip:\nUnit 001, Ground Floor, DTC Building, Sitaram Mills\nCompound\nN.M.Joshi Marg (Delisle Road), Lower Parel (E),'
+--------------------------------------------------
+📄 FILE: 000f983f41ffd61b5b0973b31445f0ed_000f983f41ffd61b5b0973b31445f0ed_IPH-50826.PDF
+   🔧 invoice_hotel_name: 'ibis Pune Hinjewadi' -> 'IBIS PUNE - AN ACCORHOTELS BRAND'
+   🔧 hotel_address: 'Rajiv Gandhi Infotech Park, Phase II, Hinjewadi, Pune - 411057' -> 'Ibis Mumbai Airport, Plot No F 77, Near Domestic Airport, Junction of Nehru Road, Western Express Highway, Ville Parle (East), Mumbai 400 099, Maharashtra, India.'
+--------------------------------------------------
+📄 FILE: 000ea9b1c44f8361891ded6bf451ffd8_000ea9b1c44f8361891ded6bf451ffd8_233.pdf
+   🔧 invoice_hotel_name: 'The Fern Residency Vadodara' -> 'THE FERN RESIDENCY, VADODARA'
+   🔧 hotel_address: 'STATION ROAD, SAYAJIGUNJ, Vadodara - 390002, Gujarat' -> 'STATION ROAD, SAYAJIGUNJ, Vadodara, Gujarat, India, 390002'
+--------------------------------------------------
+📄 FILE: 000b407ebf1f81fc0535b8bd257ad116_000b407ebf1f81fc0535b8bd257ad116__private_files_ETax-AHAD-165445-7ad116.pdf
+   🔧 invoice_hotel_name: 'Radisson Blu Hotel Ahmedabad RISING HOTEL LIMITED' -> 'Radisson BLU;'
+   🔧 hotel_address: 'Radisson Blu Hotel Ahmedabad, RISING HOTEL LIMITED, RADISSON BLU HOTEL, NR PANCHWATI CROSS RD OFF C G ROAD AMBAWADI, AHMEDABAD, Ahmedabad, 380009.' -> 'RADISSON BLU HOTEL,, NR PANCHWATI CROSS RD OFF C G ROAD AMBAWADI, AHMEDABAD,, Ahmedabad, 380009'
+--------------------------------------------------

@@ -1,0 +1,33 @@
+graph TD
+    %% Styling
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:2px,shape:rhombus;
+    classDef action fill:#e1f5fe,stroke:#0277bd,stroke-width:2px;
+    classDef loop fill:#fce4ec,stroke:#c2185b,stroke-width:2px;
+
+    Start([Input: Attachment File]) --> Check_Type{Check MIME Type}:::decision
+
+    %% PDF Path
+    Check_Type -- "PDF" --> Is_Text{Is Selectable?}:::decision
+    Is_Text -- Yes --> Extract_Text["PyMuPDF Extract"]:::action
+    Is_Text -- No --> OCR["Tesseract / Vision API"]:::action
+
+    %% Image Path
+    Check_Type -- "Image (JPG/PNG)" --> OCR
+
+    %% Excel Path (The Complex One)
+    Check_Type -- "Excel/CSV" --> Read_Rows["Pandas Read"]:::action
+    Read_Rows --> Loop_Start(("For Each Row")):::loop
+    
+    subgraph "Recursive Link Fetcher"
+        Loop_Start --> Find_URL{Has URL?}:::decision
+        Find_URL -- Yes --> Download["Download File"]:::action
+        Download --> Recurse["<b>RECURSION:</b><br/>Send back to 'Input'"]:::action
+        Find_URL -- No --> Skip["Skip Row"]:::action
+    end
+    
+    %% Output
+    Extract_Text --> Validate["<b>Validator Tool</b><br/>(Check GSTIN / Date)"]:::action
+    OCR --> Validate
+    Recurse --> Validate
+    
+    Validate --> Output([Output: Verification Status])

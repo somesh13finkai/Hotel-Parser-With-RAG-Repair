@@ -1,0 +1,73 @@
+somesh@Apples-MacBook-Pro-2 hotel_parser_poc copy % python3 grade_results.py    
+🚀 Grading Results (Smart Mode)...
+   - Loaded 100 rows from testing.csv
+   - Comparing...
+100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████████| 100/100 [00:03<00:00, 29.50it/s]
+
+========================================
+        📊 FINAL ACCURACY REPORT         
+========================================
+- invoice_hotel_name  :  87.23% (82/94)
+- hotel_gst_number    :  92.59% (75/81)
+- total_amount        :  94.62% (88/93)
+- subtotal_amount     :  90.12% (73/81)
+- tax_amount          :  93.83% (76/81)
+- invoice_date        :  76.60% (72/94)
+- invoice_number      :  78.49% (73/93)
+- buyer_gst_number    :  86.89% (53/61)
+- state_code          :  78.75% (63/80)
+----------------------------------------
+  OVERALL ACCURACY    :  86.41%
+----------------------------------------
+
+--- ❌ TOP 10 ERRORS ---
+1. [state_code]
+   File : 00010be40e97302e32f7545488749d96_00010be40e97302e32f7545488749d96_414265.pdf
+   Truth: 27
+   AI   : None
+--------------------
+2. [invoice_hotel_name]
+   File : 00049de3c6ad76e93559a6b9309c90b1_Mr Abijeet Dash 13440.pdf
+   Truth: ashtvinayak leisure private limited
+   AI   : cleartrip packages & tours private limited
+--------------------
+3. [hotel_gst_number]
+   File : 00049de3c6ad76e93559a6b9309c90b1_Mr Abijeet Dash 13440.pdf
+   Truth: 23aaica5367m1zd
+   AI   : 23aahcc1775a1z5
+--------------------
+4. [buyer_gst_number]
+   File : 00049de3c6ad76e93559a6b9309c90b1_Mr Abijeet Dash 13440.pdf
+   Truth: 23aahcc1775a1z5
+   AI   : 23aaica5367mizd
+--------------------
+5. [state_code]
+   File : 000a7854b0ed494b66770877b14606d5_000a7854b0ed494b66770877b14606d5_492761.pdf
+   Truth: 27
+   AI   : None
+--------------------
+6. [subtotal_amount]
+   File : 000b407ebf1f81fc0535b8bd257ad116_000b407ebf1f81fc0535b8bd257ad116__private_files_ETax-AHAD-165445-7ad116.pdf
+   Truth: 5513.76
+   AI   : 5504.16
+--------------------
+7. [tax_amount]
+   File : 000b407ebf1f81fc0535b8bd257ad116_000b407ebf1f81fc0535b8bd257ad116__private_files_ETax-AHAD-165445-7ad116.pdf
+   Truth: 711.1
+   AI   : 720.7
+--------------------
+8. [invoice_date]
+   File : 000b407ebf1f81fc0535b8bd257ad116_000b407ebf1f81fc0535b8bd257ad116__private_files_ETax-AHAD-165445-7ad116.pdf
+   Truth: 2024-07-03
+   AI   : 2024-03-07
+--------------------
+9. [invoice_date]
+   File : 001b5572cb91af35c4692746ff0eb229_001b5572cb91af35c4692746ff0eb229_Raj Hendry.pdf
+   Truth: 2024-09-18
+   AI   : 2024-09-19
+--------------------
+10. [invoice_date]
+   File : 002366164deec0af9d44c7a8f86903bd_002366164deec0af9d44c7a8f86903bd_453831.pdf
+   Truth: 2025-02-12
+   AI   : 2025-02-13
+--------------------

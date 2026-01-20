@@ -1,0 +1,27 @@
+graph LR
+    %% Styling
+    classDef queue fill:#ffccbc,stroke:#d84315,stroke-width:2px;
+    classDef worker fill:#e0f2f1,stroke:#00695c,stroke-width:2px;
+    classDef localai fill:#f3e5f5,stroke:#4a148c,stroke-width:2px;
+    classDef storage fill:#fff9c4,stroke:#fbc02d,stroke-width:2px;
+
+    New_Email((New Email)) -->|Push| Queue["<b>Redis Task Queue</b><br/>(Celery)"]:::queue
+
+    subgraph "Ingestion Worker (Background)"
+        Router{"Message Router"}:::worker
+        Queue --> Router
+        
+        %% Path A: Text Processing
+        Router -->|"Text Body"| Text_Proc["Text Processor"]:::worker
+        Text_Proc <-->|"Extract Entities (JSON)"| Ollama["<b>Ollama (Llama 3.1)</b><br/>(Local Inference)"]:::localai
+        
+        %% Path B: Attachment Processing
+        Router -->|"Attachments"| File_Proc["Attachment Handler"]:::worker
+        File_Proc -->|"OCR / PDF Parse"| Parser["Parser Libs"]:::worker
+        
+        %% Merging
+        Text_Proc --> Merger["Node Builder"]:::worker
+        File_Proc --> Merger
+        
+        Merger -->|"cypher.execute()"| DB[("Neo4j")]:::storage
+    end

@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual Environment
+venv/
+.venv/
+env/
+.env
+*.venv
+
+# Environment variables
+.env
+.env.*
+
+# OS specific
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+*.log
+
+# Project specific data files (Testing/Output)
+*.json
+*.csv
+!most_important.txt
+!recent_parsed_asset_link_500 (1).csv
+
+# IDEs
+.vscode/
+.idea/
+.project
+.pydevproject
+.settings/

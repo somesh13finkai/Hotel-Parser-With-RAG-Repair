@@ -1,0 +1,25 @@
+graph TD
+    %% Styling
+    classDef state fill:#f5f5f5,stroke:#333,stroke-width:2px,rx:5,ry:5;
+    classDef decision fill:#fff9c4,stroke:#fbc02d,stroke-width:2px,shape:diamond;
+    classDef tool fill:#e1f5fe,stroke:#0277bd,stroke-width:2px,shape:rect;
+
+    %% State Machine Start
+    Start((Trigger)) --> Fetch_State["<b>State: Context Fetch</b><br/>Query Graph for Thread History"]:::state
+    
+    Fetch_State --> Check_Docs["<b>State: Compliance Check</b><br/>(Run Validator Tool)"]:::state
+    
+    Check_Docs --> Docs_Valid{Are Docs Valid?}:::decision
+    
+    %% Path A: Success
+    Docs_Valid -- YES --> Set_Priority["<b>State: Update Priority</b><br/>Mark as 'Ready for Review'<br/>Score = High"]:::state
+    Set_Priority --> Notify["<b>Tool: Notification</b><br/>Update Dashboard"]:::tool
+    
+    %% Path B: Failure
+    Docs_Valid -- NO --> Draft_Reply["<b>State: Drafting</b><br/>Prompt: 'Politely ask for missing {item}'"]:::state
+    Draft_Reply --> Human_Loop["<b>State: Human Review</b><br/>(Wait for Click)"]:::state
+    
+    Human_Loop --> Approved{Approved?}:::decision
+    Approved -- YES --> Send_Email["<b>Tool: Send Email</b>"]:::tool
+    Approved -- NO --> Edit["<b>State: Edit Draft</b>"]:::state
+    Edit --> Human_Loop

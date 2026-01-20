@@ -1,0 +1,48 @@
+Yes, that is exactly the correct strategy. This is known in the industry as "Evaluation against a Golden Set."
+Your senior gave you the invoices.csv, which serves as the Ground Truth (or "Gold Standard"). Your system is the "Candidate."
+Here is the professional breakdown of how to execute this strategy to prove your 90%+ effectiveness without ambiguity.
+The 4-Step Execution Plan
+1. Data Selection (The Setup)
+Do not just take "random" 100 invoices. Take 100 invoices that actually have valid links.
+Filter: In your invoices.csv, filter out rows where attachment_url is empty or contains blob.core.windows.net (since those are broken).
+Selection: Pick 100 rows with valid s3:// or https://...s3... links.
+Save: Save this as ground_truth_100.csv.
+2. The Run (The Exam)
+Use your process_csv_files.py script. It is already built perfectly for this.
+Config: Set GROUND_TRUTH_CSV = "ground_truth_100.csv".
+Action: It will fetch the files, run them through Gemini + RAG, and save the results to MongoDB.
+Why this is good: It mimics the production environment exactly.
+3. The Grading (The Audit)
+Use your run_audit.py script. This is your "Teacher."
+It fetches the AI's answer from MongoDB.
+It fetches the Senior's answer from ground_truth_100.csv.
+It compares them using the Normalization Logic we wrote (ignoring case, Rs., and date formats).
+4. The Metrics (The Report Card)
+Do not use "text similarity" (Levenshtein distance) for everything. Use Field-Level Accuracy.
+Financials (Total, Tax): Must be an Exact Mathematical Match (within 0.05 tolerance).
+Why? "1000" vs "100" is 75% similar text-wise, but a disaster financially.
+IDs (GST, Dates): Must be an Exact Normalized Match.
+Why? 05/04/2024 and 2024-05-04 are 0% similar strings, but 100% the same date.
+Names/Addresses: Use Fuzzy Match (Score > 90).
+Why? "Hyatt Regency" vs "Hyatt Regency Hotel" is the same thing.
+Why this strategy will win over your senior
+It is Objective: You aren't saying "My AI feels right." You are saying "I ran 100 files, and 94 of them matched your data exactly."
+It Exposes "Their" Errors:
+You will find cases where Your AI is right and His CSV is wrong (e.g., his system missed a decimal point or a tax component).
+When you show him: "Here are 5 cases where the old system recorded 0.00 but the PDF clearly says ₹12,500", the conversation shifts from "Does your AI work?" to "Your AI is better than what we have."
+Summary of Commands to Run
+1. Create the clean list (Python snippet):
+code
+Python
+import pandas as pd
+df = pd.read_csv("invoices.csv")
+# Keep only S3 links
+df = df[df['attachment_url'].str.contains("s3", na=False)]
+# Take 100
+df_100 = df.head(100)
+df_100.to_csv("ground_truth_100.csv", index=False)
+2. Run the Processing:
+Modify process_csv_files.py to use ground_truth_100.csv and run it.
+3. Run the Audit:
+Modify run_audit.py to use ground_truth_100.csv and run it.
+This is the standard, scientific way to prove software quality. Go for it.

@@ -1,0 +1,12 @@
+I actually have this requirement as well, that after checking for the text layer, and getting the gst number, or using tesseract if text layer is unavailable, to get the gst number, then we take a template from mongodb that has that gst number and we send the invoice to gemini with that template in the prompt, according to which we want our result, and then that has to be repaired by the invoice repair agent(if needed)
+
+
+And this is the flow diagram that I have in mind, so this system keeps getting better and better over time.
+Since we also save the template(without the data) that the final output was saved with into mongodb.
+
+
+
+should this be the testing strateget : 
+1. We take 100 invoices from the invoices.csv, then we fetch the same from s3 or whatever, then we pass these 100 invoices through our system.
+2. after parsing, we check the mongodb saved collections to the invoices.csv again, and check the similarity percentage, then calculate the accuracy using that.
+

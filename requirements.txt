@@ -1,0 +1,26 @@
+# --- Core Logic & Data ---
+pandas
+pydantic
+python-dotenv
+tqdm
+requests
+certifi
+
+# --- Database & Storage ---
+pymongo
+boto3
+
+# --- PDF & Image Processing ---
+pdfplumber
+pdf2image
+Pillow
+pytesseract
+
+# --- AI & LLM ---
+google-generativeai
+google-genai
+
+# --- Vector Search & RAG ---
+sentence-transformers
+faiss-cpu
+rapidfuzz

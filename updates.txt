@@ -1,0 +1,12 @@
+Changes needed :
+
+1. I want the phase 1 text scanning to be used for getting the GSTIN/GSTnumber or whatever it is, to be used to fetch a similar template from the templates present in a mongodb collection that I will give.
+2. I want the fetched template to be used inside the prompt to guide the llm to give the json after extracting from the invoice in the templates format.
+3. In case there is no text layer(scanned image pdf) I want tesseract OCR to be used for extracting the GSTIN/GSTnumber, then repair it using the rap pipeline(if there are any errors in that one) then fetch the template using that GSTIN number, then send the invoice as well as that template to the llm, so it can give the best possible response.
+4. In case there is not template found for the GSTIN number, I want there to be a default template, that will be sent to the llm, for processing, and there should a little freedom to the llm to change/modify that template according to the invoice. once this template is filled populated with the data from the invoice by the llm model, this should be save to mongo just like other cases, but one more thing, the template(devoid of the data) should be added to the mongo collection which has the GSTIN/template data.
+
+
+tell me how complex this is and would this make the system better or not.
+Also tell me how long it would take to implement this system.
+
+Do not implement anything for now, just tell me what I asked for.

@@ -1,0 +1,10 @@
+
+these 5 are the most important fields for our purpose :
+
+
+
+GSTIN of the hotel/TMC and the customer
+invoice number
+date
+invoice total amount
+total tax amount

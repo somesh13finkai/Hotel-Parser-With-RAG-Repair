@@ -1,0 +1,114 @@
+graph TD
+    %% ==========================================
+    %% 1. INFRASTRUCTURE LAYER (External Systems)
+    %% ==========================================
+    subgraph Infra ["External Infrastructure"]
+        direction TB
+        style Infra fill:#f5f5f5,stroke:#333,stroke-width:2px
+        
+        S3_AZURE[("☁️ Cloud Storage<br/>(S3 & Azure Blob)")]
+        MONGO_DB[("🍃 MongoDB<br/>(Metadata & Logs)")]
+        GEMINI_API["✨ Gemini 1.5 Pro API"]
+        TESSERACT_ENG[("👁️ Tesseract OCR<br/>(Local System Tool)")]
+    end
+
+    %% ==========================================
+    %% 2. APPLICATION LAYER (The Code Structure)
+    %% ==========================================
+    subgraph App ["Scout & Switch Application"]
+        direction TB
+        style App fill:#e3f2fd,stroke:#1565c0,stroke-width:2px
+
+        %% --- A. Entry Point ---
+        subgraph Main ["main.py"]
+            direction TB
+            INIT["1. Initialize Adapters<br/>(Inject S3/Azure functions)"]
+            INJECT["2. Inject Dependencies<br/>into Pipeline"]
+        end
+
+        %% --- B. Interfaces (The Rules) ---
+        subgraph Interfaces ["src/interfaces.py (Contracts)"]
+            style Interfaces fill:#fff3e0,stroke:#e65100,stroke-dasharray: 5 5
+            I_SCOUT[["<< Interface >><br/>IScout<br/>extract_text()"]]
+            I_DB[["<< Interface >><br/>IDatabase<br/>save_invoice()"]]
+            I_LLM[["<< Interface >><br/>ILLMClient<br/>generate_json()"]]
+        end
+
+        %% --- C. Adapters (The Implementation / Legacy Logic) ---
+        subgraph Adapters ["src/adapters.py (Real Tools)"]
+            direction TB
+            style Adapters fill:#fffde7,stroke:#fbc02d
+            
+            %% Adapter 1: Cloud Scout
+            CLOUD_SCOUT["CloudStorageScout"]
+            style CLOUD_SCOUT fill:#ffcc00,stroke:#333,stroke-width:2px
+            note_scout[/"Legacy Logic:<br/>1. Check URL (S3 vs Azure)<br/>2. Fetch Bytes<br/>3. Run Tesseract (if needed)"/]
+
+            %% Adapter 2: Mongo
+            MONGO_ADAPTER["MongoAdapter"]
+            style MONGO_ADAPTER fill:#ffcc00,stroke:#333,stroke-width:2px
+            note_mongo[/"Legacy Update Logic:<br/>$set: {parser_status: 'PARSED'}<br/>Map JSON to 'AI_parsed_data'"/]
+
+            %% Adapter 3: Gemini
+            GEMINI_ADAPTER["GeminiAdapter"]
+        end
+
+        %% --- D. Core Business Logic (The 5 Phases) ---
+        subgraph Core ["src/core.py (The Brain)"]
+            direction TB
+            style Core fill:#e1f5fe,stroke:#0277bd
+            
+            PIPELINE_CLASS["Pipeline.run()"]
+
+            subgraph Logic ["Business Logic Flow"]
+                PHASE_1["Phase 1: Scout<br/>(Download -> OCR -> Identify GSTIN)"]
+                PHASE_2["Phase 2: Router<br/>(Find Template or Use Universal)"]
+                PHASE_3["Phase 3: Extraction<br/>(Call LLM for JSON)"]
+                
+                subgraph Repair_Loop ["Phase 4: Validation"]
+                    VALIDATE{"Check Nulls?"}
+                    RETRY["Retry with Feedback"]
+                end
+                
+                PHASE_5["Phase 5: Save & Learn<br/>(Update Mongo & Create New Schema)"]
+            end
+        end
+    end
+
+    %% ==========================================
+    %% 3. CONNECTIONS & DATA FLOW
+    %% ==========================================
+
+    %% Main Wiring
+    INIT --> CLOUD_SCOUT
+    INIT --> MONGO_ADAPTER
+    INIT --> GEMINI_ADAPTER
+    INJECT --> PIPELINE_CLASS
+
+    %% Core Logic Flow
+    PIPELINE_CLASS --> PHASE_1
+    PHASE_1 --> PHASE_2 --> PHASE_3 --> VALIDATE
+    VALIDATE -- "Fail" --> RETRY --> PHASE_3
+    VALIDATE -- "Pass" --> PHASE_5
+
+    %% Core Uses Interfaces (Dependency Inversion)
+    PHASE_1 -.->|Calls| I_SCOUT
+    PHASE_2 -.->|Calls| I_DB
+    PHASE_3 -.->|Calls| I_LLM
+    PHASE_5 -.->|Calls| I_DB
+    RETRY -.->|Calls| I_LLM
+
+    %% Adapters Implement Interfaces
+    CLOUD_SCOUT -- "Implements" --> I_SCOUT
+    MONGO_ADAPTER -- "Implements" --> I_DB
+    GEMINI_ADAPTER -- "Implements" --> I_LLM
+
+    %% Adapters Connect to Infrastructure
+    CLOUD_SCOUT <==>|"1. Fetch File"| S3_AZURE
+    CLOUD_SCOUT <==>|"2. Extract Text"| TESSERACT_ENG
+    MONGO_ADAPTER <==>|"Update Documents"| MONGO_DB
+    GEMINI_ADAPTER <==>|"Generate Content"| GEMINI_API
+
+    %% Legacy Notes Associations
+    note_scout -.- CLOUD_SCOUT
+    note_mongo -.- MONGO_ADAPTER
